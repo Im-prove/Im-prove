@@ -181,4 +181,4 @@ I care about thoughtful engineering, readable systems, and learning across disci
 
 <sub>Minimal structure. Calm motion. Serious engineering.</sub>
 
-Last updated: 2026-12-27 04:41:45 UTC
+Last updated: 2026-12-28 05:05:50 UTC
